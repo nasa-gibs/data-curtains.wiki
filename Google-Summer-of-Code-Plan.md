@@ -107,3 +107,6 @@ My semester ends on April 27, so I will be able to start working on the project 
 ## Week 16 -17 (August 8 - August 21)
 * Buffer Weeks to contain backlogs if any.
 
+##Outreach
+* Make a Youtube Video and a Presentation, introducing and demoing the project.
+
